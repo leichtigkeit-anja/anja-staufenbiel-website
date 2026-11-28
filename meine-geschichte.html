@@ -73,6 +73,8 @@
   .menu { display: flex; align-items: center; gap: 34px; list-style: none; }
   .menu a { color: var(--navy); text-decoration: none; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
   .menu a:hover { color: var(--gold-deep); }
+  .menu a { white-space: nowrap; }
+  @media (min-width: 921px) and (max-width: 1180px) { .menu { gap: 20px; } .menu a { font-size: 12px; letter-spacing: .1em; } .menu .btn { padding: 12px 18px; } }
   .menu .btn { padding: 13px 24px; font-size: 11px; color: #fff; }
   .burger { display: none; background: none; border: none; cursor: pointer; width: 44px; height: 44px; position: relative; }
   .burger span, .burger span::before, .burger span::after { position: absolute; left: 10px; width: 24px; height: 1px; background: var(--navy); content: ""; transition: .3s; }
@@ -440,6 +442,7 @@
       <li><a href="index.html#wege">Begleitung</a></li>
       <li><a href="index.html#quiz">Quiz</a></li>
       <li><a href="index.html#fragen">Fragen</a></li>
+      <li><a href="#" class="link-shop">Shop</a></li>
       <li><a href="#" class="btn btn-gold link-gespraech">Klarheitsgespräch</a></li>
     </ul>
   </nav>
@@ -594,6 +597,7 @@
         <li><a href="quiz.html">Energie-Quiz</a></li>
         <li><a href="#" class="link-freebie">Rückfluss-Session</a></li>
         <li><a href="#" class="link-reset">The Frequency Reset</a></li>
+        <li><a href="#" class="link-shop">Shop</a></li>
       </ul>
       <ul>
         <li><a href="#" class="link-instagram">Instagram</a></li>
@@ -611,6 +615,7 @@
 const LINKS = {
   gespraech: "https://meet.brevo.com/anja-staufenbiel-1/klarheitsgesprach",                                   // Brevo-Kalender für das Klarheitsgespräch
   reset: "https://frequency-reset.online",
+  shop: "https://freequency-spirit.mytentary.com",        // Tentary-Shop
   zoom: "#",
   freebie: "quiz.html",
   instagram: "https://www.instagram.com/freequency_spirit/",
